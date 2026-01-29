@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.unmirrored {
+    transform: scaleX(-1);
+  }
+  
